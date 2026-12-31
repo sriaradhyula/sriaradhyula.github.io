@@ -57,7 +57,7 @@ GitHub's autonomous mode for Copilot. It picks up issues, creates branches, and 
 
 ### Sortie
 
-[Sortie](https://github.com/nichochar/sortie) turns issue tracker tickets into autonomous coding agent sessions. It is agent-agnostic and tracker-agnostic: a single Go binary with SQLite persistence. Where Symphony is opinionated about Linear and Codex, Sortie is designed to plug into whatever tracker and agent you already use. Lightweight and composable.
+Sortie turns issue tracker tickets into autonomous coding agent sessions. It is agent-agnostic and tracker-agnostic: a single Go binary with SQLite persistence. Where Symphony is opinionated about Linear and Codex, Sortie is designed to plug into whatever tracker and agent you already use. Lightweight and composable.
 
 ---
 
@@ -239,7 +239,7 @@ The teams that invest in understanding these patterns now, even if they start wi
 - [Sympozium: AI Agent Orchestration on Kubernetes](https://github.com/sympozium-ai/sympozium) (Alex Jones, 2026)
 - [DevIQ Symphony: Building Autonomous AI Developers at Enterprise Scale](https://www.deviq.io/insights/devops-ai-agent-symphony-part-1) (DevIQ, 2026)
 - [Implementing a Secure Sandbox for Local Agents](https://cursor.com/blog/agent-sandboxing) (Cursor, 2026)
-- [Sortie](https://github.com/nichochar/sortie) (2026)
+- Sortie (2026)
 - [Vibe Kanban](https://vibekanban.com) (BloopAI, 2026)
 - [Awesome Agent Orchestrators](https://github.com/andyrewlee/awesome-agent-orchestrators) (2026)
 - [The Code Agent Orchestra](https://addyosmani.com/blog/code-agent-orchestra/) (Addy Osmani, 2026)
